@@ -8,13 +8,14 @@ The most compute intensive part of solving this equation is a sub part that solv
 
 # Log
 ### 31.12.2019
-The iconal equation solver is working. Here are some demo images.
+The eikonal equation solver is working. Here are some demo images.
 
-These are typical test cases for the iconal equation solver.
-[[images/IconalTest1.bmp]]] [[images/IconalTest2.bmp]]
+These are typical test cases for the eikonal equation solver.
+[[Images/IconalTest1.bmp]] 
+[[Images/IconalTest2.bmp]]
 
 A more interesting image:
-[[images/IconalComplex.bmp]]
+[[Images/IconalComplex.bmp]]
 
 The concept of velocity (magnitude) depending on peoples density is implemented. Observable is a sharp fall off, after a certain density has been reached. The density decreases radially linearly here.
 [[images/Velocity.png]]
@@ -25,7 +26,7 @@ Adding the consequences to the situation mentioned above yields:
 
 
 I have also run the solver through the CUDA profiler. I need around 50 iterations for the zig zag problem on RunIconalGodunov. If anyone has an idea of how to get rid of the MIO pipeline stalls it would be greatly appreciated.
-[[images/report.png]]
+[[Images/report.png]]
 
 
 
