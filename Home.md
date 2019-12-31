@@ -16,7 +16,17 @@ These are typical test cases for the iconal equation solver.
 A more interesting image:
 [[images/IconalComplex.bmp]]
 
+The concept of velocity (magnitude) depending on peoples density is implemented. Observable is a sharp fall off, after a certain density has been reached. The density decreases radially linearly here.
+[[images/Velocity.png]]
+
+Adding the consequences to the situation mentioned above yields:
+[[images/IconalVelocity.png]]
+
+
+
 I have also run the solver through the CUDA profiler. I need around 50 iterations for the zig zag problem on RunIconalGodunov. If anyone has an idea of how to get rid of the MIO pipeline stalls it would be greatly appreciated.
 [[images/report.png]]
+
+
 
  
