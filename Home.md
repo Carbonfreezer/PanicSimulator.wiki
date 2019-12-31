@@ -8,7 +8,7 @@ The most compute intensive part of solving this equation is a sub part that solv
 
 # Log
 ### 31.12.2019
-The iconal equation solver is working. Here are some demo images.
+The eikonal equation solver is working. Here are some demo images.
 
 These are typical test cases for the iconal equation solver.
 [[Images/IconalTest1.bmp]] 
