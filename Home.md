@@ -29,5 +29,4 @@ I have also run the solver through the CUDA profiler. I need around 50 iteration
 [[Images/report.png]]
 
 
-
  
