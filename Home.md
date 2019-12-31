@@ -18,10 +18,10 @@ A more interesting image:
 [[Images/IconalComplex.bmp]]
 
 The concept of velocity (magnitude) depending on peoples density is implemented. Observable is a sharp fall off, after a certain density has been reached. The density decreases radially linearly here.
-[[images/Velocity.png]]
+[[Images/Velocity.png]]
 
 Adding the consequences to the situation mentioned above yields:
-[[images/IconalVelocity.png]]
+[[Images/IconalVelocity.png]]
 
 
 
