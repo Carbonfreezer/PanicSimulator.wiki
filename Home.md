@@ -10,7 +10,7 @@ The most compute intensive part of solving this equation is a sub part that solv
 ### 31.12.2019
 The eikonal equation solver is working. Here are some demo images.
 
-These are typical test cases for the iconal equation solver.
+These are typical test cases for the eikonal equation solver.
 [[Images/IconalTest1.bmp]] 
 [[Images/IconalTest2.bmp]]
 
