@@ -8,6 +8,6 @@ The most compute intensive part of solving this equation is a sub part that solv
 
 # Log
 ### 31.12.2019
-The eikonal equation solver is working.[Log 31.12.2019]
+The eikonal equation solver is working. [[Log 31.12.2019]]
 
  
