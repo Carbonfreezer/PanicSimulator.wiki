@@ -7,6 +7,6 @@ This program here runs almost exclusively on the GPU.
 The most compute intensive part of solving this equation is a sub part that solves the Eikonal equation. For a simulation area of 144m * 144m this can be dones with this code under 5 milli seconds. 
 
 # Log
-The eikonal equation solver is working. [[Log 31.12.2019]]
-The numerics seem to be stable [[Log 08.01.2020]]
+* The eikonal equation solver is working. [[Log 31.12.2019]]
+* The numerics seem to be stable [[Log 08.01.2020]]
  
