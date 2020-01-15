@@ -9,4 +9,5 @@ The most compute intensive part of solving this equation is a sub part that solv
 # Log
 * The eikonal equation solver is working. [[Log 31.12.2019]]
 * The numerics seem to be stable [[Log 08.01.2020]]
+* Beginning of serious testing [[Log 15.01.2020]]
  
