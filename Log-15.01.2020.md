@@ -8,3 +8,8 @@ corridor makes the simulation take longer and comes with a higher propability of
 
 [![Corner clogging](https://img.youtube.com/vi/duuz9JE9o0s/0.jpg)](https://www.youtube.com/watch?v=duuz9JE9o0s)
 
+This video shows the flipping of the stream between two gates.
+
+[![Swap effect at two gates](https://img.youtube.com/vi/sE6vZXKnfWs/0.jpg)](https://www.youtube.com/watch?v=sE6vZXKnfWs)
+
+
