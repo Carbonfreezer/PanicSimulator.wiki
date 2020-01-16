@@ -12,4 +12,7 @@ This video shows the flipping of the stream between two gates.
 
 [![Swap effect at two gates](https://img.youtube.com/vi/sE6vZXKnfWs/0.jpg)](https://www.youtube.com/watch?v=sE6vZXKnfWs)
 
+When entering a common corridor from both sides a clash in the initial phase may arise.
+
+[![Double entry problem](https://img.youtube.com/vi/6m9N5beO8cA/0.jpg)](https://www.youtube.com/watch?v=6m9N5beO8cA)
 
