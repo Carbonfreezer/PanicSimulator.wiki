@@ -16,3 +16,10 @@ When entering a common corridor from both sides a clash in the initial phase may
 
 [![Double entry problem](https://img.youtube.com/vi/6m9N5beO8cA/0.jpg)](https://www.youtube.com/watch?v=6m9N5beO8cA)
 
+This video shows the evacuation of a blob through a single and a double gate.
+
+[![Evacuation of blobs through gate](https://img.youtube.com/vi/LRQI2UrBADY/0.jpg)](https://www.youtube.com/watch?v=LRQI2UrBADY)
+
+
+
+
