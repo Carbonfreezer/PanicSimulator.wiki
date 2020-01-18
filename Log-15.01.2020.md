@@ -25,4 +25,9 @@ This video showcases a problem with small side exists from a main escape route.
 [![Problem of side corridors](https://img.youtube.com/vi/lCrwyW4XdZI/0.jpg)](https://www.youtube.com/watch?v=lCrwyW4XdZI)
 
 
+This video copares two different emergeny exit allocations on a plane type scenario.
+
+[![Emergency exits](https://img.youtube.com/vi/9TRv4owpO_0/0.jpg)](https://www.youtube.com/watch?v=9TRv4owpO_0)
+
+
 
