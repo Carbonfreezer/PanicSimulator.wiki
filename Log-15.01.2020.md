@@ -20,6 +20,9 @@ This video shows the evacuation of a blob through a single and a double gate.
 
 [![Evacuation of blobs through gate](https://img.youtube.com/vi/LRQI2UrBADY/0.jpg)](https://www.youtube.com/watch?v=LRQI2UrBADY)
 
+This video showcases a problem with small side exists from a main escape route.
+
+[![Problem of side corridors](https://img.youtube.com/vi/lCrwyW4XdZI/0.jpg)](https://www.youtube.com/watch?v=lCrwyW4XdZI)
 
 
 
