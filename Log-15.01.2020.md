@@ -27,7 +27,7 @@ This video showcases a problem with small side exists from a main escape route.
 
 This video copares two different emergeny exit allocations on a plane type scenario.
 
-[![Emergency exits](https://img.youtube.com/vi/hr5M8mifhiSQ/0.jpg)](https://www.youtube.com/watch?v=hr5M8mifhiSQ)
+[![Emergency exits](https://img.youtube.com/vi/r5M8mifhiSQ/0.jpg)](https://www.youtube.com/watch?v=r5M8mifhiSQ)
 
 
 
